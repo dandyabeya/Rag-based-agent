@@ -20,3 +20,4 @@ Read and execute: `$ARGUMENTS`
    - Files created/modified  
    - Test results (if applicable)
    - Any deviations from plan and why
+5. **Update your progress to PROGRESS.MD.
